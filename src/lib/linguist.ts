@@ -67,7 +67,9 @@ class Linguist {
   ): Promise<Record<string, unknown>> {
     await this.ensureBinaryExtensionsFixture()
     const { default: analyse } = await import('linguist-js')
-    const result = await analyse.analyseFolders([targetDirectory])
+    const result = await analyse.analyseFolders([targetDirectory], {
+      offline: true
+    })
     return result.languages.results
   }
 }
