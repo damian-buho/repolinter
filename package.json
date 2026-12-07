@@ -99,7 +99,7 @@
     "globals": "17.15.0",
     "markdownlint": "0.42.2",
     "mock-http-server": "1.4.5",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "tsx": "4.23.15",
     "typedoc": "0.28.20",
     "typedoc-rhineai-theme": "1.2.0",
