@@ -244,8 +244,8 @@ importers:
         specifier: 26.6.11
         version: 26.6.11
       audit-ci:
-        specifier: 7.1.0
-        version: 7.1.0
+        specifier: 7.1.1
+        version: 7.1.1
       eslint:
         specifier: 10.16.0
         version: 10.16.0
@@ -1259,8 +1259,8 @@ packages:
     resolution: {integrity: sha512-kNOjDqAh7px0XWNI+4QbzoiR/nTkHAWNud2uvnJquD1/x5a7EQZMJT0AczqK0Qn67oY/TTQ1LbUKajZpp3I9tQ==}
     engines: {node: '>=8.0.0'}
 
-  audit-ci@7.1.0:
-    resolution: {integrity: sha512-PjjEejlST57S/aDbeWLic0glJ8CNl/ekY3kfGFPMrPkmuaYaDKcMH0F9x9yS9Vp6URhuefSCubl/G0Y2r6oP0g==}
+  audit-ci@7.1.1:
+    resolution: {integrity: sha512-NjPGsMZM/p1JV6pzvit356gkhrzty/dEtQWPRlIExzRbnmAiBtdvtbV/67l9YvQOO2ULedGimHnwWZoOz9afsw==}
     engines: {node: '>=16'}
     hasBin: true
 
@@ -3714,7 +3714,7 @@ snapshots:
 
   atomic-sleep@1.0.0: {}
 
-  audit-ci@7.1.0:
+  audit-ci@7.1.1:
     dependencies:
       cross-spawn: 7.1.2
       escape-string-regexp: 4.0.0
