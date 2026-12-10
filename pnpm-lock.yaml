@@ -183,8 +183,8 @@ importers:
   .:
     dependencies:
       '@asciidoctor/core':
-        specifier: 4.3.0
-        version: 4.3.0
+        specifier: 4.4.0
+        version: 4.4.0
       ajv:
         specifier: 8.20.0
         version: 8.20.0
@@ -297,8 +297,8 @@ importers:
 
 packages:
 
-  '@asciidoctor/core@4.3.0':
-    resolution: {integrity: sha512-GjUCNKhhMp7Sbp70biHN7dNS9DvnOqdO1Z4XflgQX7NZ9+GtpFglTaZ8R+VlrL9XqzuJ9KJDcq8FlMD8CSzXDw==}
+  '@asciidoctor/core@4.4.0':
+    resolution: {integrity: sha512-9jSrCqFABI1rvpN/hcNEJaPxnkdtAmrqsYHxPH7phCjNNQQ3k2PfK21REgtPDPAvrwKB4XtlU5ZfQ7n72jQeqg==}
     engines: {node: '>=20'}
     peerDependencies:
       highlight.js: ^11.0.0
@@ -2759,7 +2759,7 @@ packages:
 
 snapshots:
 
-  '@asciidoctor/core@4.3.0': {}
+  '@asciidoctor/core@4.4.0': {}
 
   '@babel/code-frame@8.0.6':
     dependencies:
