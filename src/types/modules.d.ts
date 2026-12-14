@@ -14,7 +14,7 @@ declare module 'find-config' {
   export default function (
     name: string,
     options?: { dir?: string; cwd?: string }
-  ): string | null
+  ): string | undefined
 }
 
 declare module 'gitlog' {
