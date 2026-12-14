@@ -12,10 +12,14 @@ import Result from '../../src/lib/result.js'
 import * as repolinter from '../../src/index.js'
 import type { LintResult } from '../../src/index.js'
 
+const SUCCESS_SYMBOL = '\u{2714}'
+const WARNING_SYMBOL = '\u{26A0}'
+const ERROR_SYMBOL = '\u{2718}'
+
 const SYMBOLS: Record<string, string> = {
-  success: '\u{2714}',
-  warning: '\u{26A0}',
-  error: '\u{2718}'
+  success: SUCCESS_SYMBOL,
+  warning: WARNING_SYMBOL,
+  error: ERROR_SYMBOL
 }
 
 describe('formatters', () => {
