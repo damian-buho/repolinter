@@ -70,7 +70,7 @@ function gitGrep(
   return spawnSync('git', arguments_, { timeout: GIT_TIMEOUT_MS })
     .stdout.toString()
     .split('\n')
-    .filter(x => !!x)
+    .filter(Boolean)
 }
 
 function gitLinesAtCommit(

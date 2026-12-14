@@ -169,8 +169,11 @@ async function fileContents(
             )
           }
 
-          let currentMatch: RegExpExecArray | null
-          while ((currentMatch = regex.exec(matchedLine)) !== null) {
+          for (
+            let currentMatch = regex.exec(matchedLine);
+            currentMatch !== null;
+            currentMatch = regex.exec(matchedLine)
+          ) {
             contextLines.push({
               line: current,
               context: getContext(

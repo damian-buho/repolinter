@@ -41,7 +41,7 @@ function grepLog(
 }
 
 function parseLog(log: string): CommitInfo[] {
-  const logEntries = log.split('\ncommit ').filter(x => !!x)
+  const logEntries = log.split('\ncommit ').filter(Boolean)
 
   return logEntries.map(entry => extractInfo(entry))
 }

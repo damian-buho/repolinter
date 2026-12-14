@@ -6,10 +6,15 @@ import type FormatResultType from '../lib/formatresult.js'
 import type { ResultTarget } from '../lib/result.js'
 import type { LintResult } from '../index.js'
 
+const SUCCESS_SYMBOL = '\u{2714}'
+const WARNING_SYMBOL = '\u{26A0}'
+const ERROR_SYMBOL = '\u{2718}'
+const EM_DASH = '\u{2014}'
+
 const LOG_SYMBOLS = {
-  success: '\u{2714}',
-  warning: '\u{26A0}',
-  error: '\u{2718}'
+  success: SUCCESS_SYMBOL,
+  warning: WARNING_SYMBOL,
+  error: ERROR_SYMBOL
 }
 
 function symbolFor(level: string, isPassed: boolean): string {
@@ -28,10 +33,10 @@ function formatTarget(t: ResultTarget, indent: string): string {
 
 function formatLintResult(result: FormatResultType): string {
   if (result.status === FormatResult.ERROR) {
-    return `${LOG_SYMBOLS.error} ${result.ruleInfo.name}: error \u{2014} ${result.runMessage}`
+    return `${LOG_SYMBOLS.error} ${result.ruleInfo.name}: error ${EM_DASH} ${result.runMessage}`
   }
   if (result.status === FormatResult.IGNORED) {
-    return `${result.ruleInfo.name}: ignored \u{2014} ${result.runMessage}`
+    return `${result.ruleInfo.name}: ignored ${EM_DASH} ${result.runMessage}`
   }
 
   const lint = result.lintResult
@@ -51,7 +56,7 @@ function formatLintResult(result: FormatResultType): string {
     const t = lint.targets[0]
     if (!t) throw new Error('pr_comment_formatter: single target missing')
     const path = t.path || t.pattern || ''
-    const message = t.message ? ` \u{2014} ${t.message}` : ''
+    const message = t.message ? ` ${EM_DASH} ${t.message}` : ''
     return `${sym} ${result.ruleInfo.name}${path ? ` (${path})` : ''}${message}`
   }
 
@@ -89,12 +94,12 @@ function formatFixResult(result: FormatResultType): string | undefined {
   if (targets.length === 1) {
     const t = targets[0]
     if (!t) throw new Error('pr_comment_formatter: single fix target missing')
-    return `${sym} ${result.ruleInfo.name}: ${t.path || t.pattern}${t.message ? ` \u{2014} ${t.message}` : ''}`
+    return `${sym} ${result.ruleInfo.name}: ${t.path || t.pattern}${t.message ? ` ${EM_DASH} ${t.message}` : ''}`
   }
   const lines = [`${sym} ${result.ruleInfo.name}: ${targets.length} files`]
   for (const t of targets) {
     lines.push(
-      `  ${sym} ${t.path || t.pattern}${t.message ? ` \u{2014} ${t.message}` : ''}`
+      `  ${sym} ${t.path || t.pattern}${t.message ? ` ${EM_DASH} ${t.message}` : ''}`
     )
   }
   return lines.join('\n')
