@@ -3,5 +3,5 @@
   // Fail on every severity, as plain npm/pnpm audit does
   "low": true,
   // Suppressed advisories: GHSA ids, "path|GHSA" strings or package names
-  "allowlist": ["domutils"]
+  "allowlist": []
 }
