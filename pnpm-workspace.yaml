@@ -4,6 +4,7 @@
 
 allowBuilds:
   esbuild: true
+  pnpm: true
   unrs-resolver: false
 
 minimumReleaseAgeExclude:
