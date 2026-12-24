@@ -266,8 +266,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       audit-ci:
-        specifier: 8.0.1
-        version: 8.0.1
+        specifier: 8.1.0
+        version: 8.1.0
       eslint:
         specifier: 10.17.0
         version: 10.17.0
@@ -1364,8 +1364,8 @@ packages:
     resolution: {integrity: sha512-kNOjDqAh7px0XWNI+4QbzoiR/nTkHAWNud2uvnJquD1/x5a7EQZMJT0AczqK0Qn67oY/TTQ1LbUKajZpp3I9tQ==}
     engines: {node: '>=8.0.0'}
 
-  audit-ci@8.0.1:
-    resolution: {integrity: sha512-ZtXJREPVwqWJnHfxIHfMnuz5nTvz8Jc6az+PJZmrkZ4Qg0iQHGCRL3baXp+qXR+ojmhGIY5ZnNeVbuzkwg36xg==}
+  audit-ci@8.1.0:
+    resolution: {integrity: sha512-dYXtcFNYpyvUIo4FTH70jGqIiqELS3nVyPnvvC2TryRzNsnR29rdSGqmcPWcU/R4/bE/2Pez56aeNkX92h0ipQ==}
     engines: {node: '>=22.13.0'}
     hasBin: true
 
@@ -3785,7 +3785,7 @@ snapshots:
 
   atomic-sleep@1.0.0: {}
 
-  audit-ci@8.0.1:
+  audit-ci@8.1.0:
     dependencies:
       '@streamparser/json': 0.0.26
       '@types/node': 26.6.12
