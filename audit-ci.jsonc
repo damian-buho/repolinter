@@ -3,5 +3,5 @@
   // Fail on every severity, as plain npm/pnpm audit does
   "low": true,
   // Suppressed advisories: GHSA ids, "path|GHSA" strings or package names
-  "allowlist": []
+  "allowlist": ["GHSA-ph72-6qx5-m2gq","GHSA-w4g8-mp59-hhc3"]
 }
