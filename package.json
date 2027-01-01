@@ -101,7 +101,7 @@
     "markdownlint": "0.42.2",
     "mock-http-server": "1.4.5",
     "prettier": "3.10.3",
-    "tsx": "4.23.16",
+    "tsx": "4.23.18",
     "typedoc": "0.28.20",
     "typedoc-rhineai-theme": "1.2.0",
     "typescript": "6.0.3",
